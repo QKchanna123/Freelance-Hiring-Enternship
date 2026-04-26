@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelance Hiring</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    .box {
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background: #fafafa;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>📢 Freelance Hiring</h1>
+
+  <div class="box">
+    <h2>Working Hours</h2>
+    <ul>
+      <li>10:30 AM to 6:00 PM</li>
+      <li>1 Hour Lunch Break</li>
+      <li><strong>No timing compromise</strong></li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Requirements</h2>
+    <ul>
+      <li>High English Level</li>
+      <li>6 Months Commitment</li>
+      <li>Fresh & Experienced both can apply</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Tools Required</h2>
+    <ul>
+      <li>Personal Laptop</li>
+      <li>Personal Mobile</li>
+      <li>Stable Internet</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Earning Model</h2>
+    <p>Learning + Earning Opportunity</p>
+    <p>50% Share will be deducted after earning starts</p>
+  </div>
+
+  <div class="box">
+    <h2>English Test</h2>
+    <p><strong>1.</strong> Rewrite:</p>
+    <p>i am doing work from long time but not getting good result</p>
+
+    <p><strong>2.</strong> Write 100-150 words on:</p>
+    <p>Why do you want to work as a freelancer?</p>
+
+    <p><strong>3.</strong> Correct sentence:</p>
+    <p>He don't knows how to write proper email</p>
+
+    <p><strong>4.</strong> Write a short professional email to a client asking for work.</p>
+  </div>
+
+  <div class="box" style="text-align:center;">
+    <h2>Apply Now</h2>
+    <p>Send your Name, Experience & Test Answers</p>
+    <button onclick="alert('Send your details via WhatsApp or Email')">Apply</button>
+  </div>
+</div>
+
+</body>
+</html>
